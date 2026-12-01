@@ -31,6 +31,6 @@ TORCH_CUDA_ARCH_LIST="9.0" \
     uv pip install . --no-build-isolation -v
 
 # few dependencies require fortran compiler. Provide it via GCC
-module load GCC/14.2.0
+#module load GCC/14.2.0 : We don't need this anymore as we have added GCC 11.5.0 to the OS 
 uv pip install jax[cuda12] nichecompass[all]
 uv pip install squidpy gdown
